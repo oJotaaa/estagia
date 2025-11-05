@@ -1,0 +1,50 @@
+# 1. Chaves Secretas e Arquivos de Ambiente
+back-end/.env
+
+# 2. Ambiente Virtual (venv)
+# Contém todos os pacotes Python instalados, é muito pesado
+back-end/venv/
+
+# 3. Banco de Dados
+back-end/db.sqlite3
+
+# 4. Cache do Python
+**/__pycache__/
+*.py[cod]
+
+# 5. Logs
+*.log
+
+
+# ---------------------------------
+# Node / React / Vite (para a pasta "front-end")
+# ---------------------------------
+
+# A pasta mais pesada do projeto, pode ter milhares de arquivos
+front-end/projeto-estagia/node_modules/
+
+
+# O código "compilado" que é gerado para produção
+front-end/projeto-estagia/dist/
+front-end/projeto-estagia/build/
+
+
+# Qualquer arquivo .env no front-end
+front-end/projeto-estagia/.env*
+!front-end/projeto-estagia/.env.example
+
+# Logs e Caches do Node
+front-end/projeto-estagia/*.log
+front-end/projeto-estagia/.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
