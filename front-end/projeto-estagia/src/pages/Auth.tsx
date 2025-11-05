@@ -30,7 +30,7 @@ const Auth = () => {
 
   const handleLogin = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // TODO: Implementar lógica de login
+    // Implementar lógica de login
     const meuFormData = new FormData(e.currentTarget);
     const dadosDoFormulario = Object.fromEntries(meuFormData);
 
