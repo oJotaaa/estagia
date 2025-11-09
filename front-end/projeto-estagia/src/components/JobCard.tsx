@@ -66,6 +66,12 @@ const JobCard = ({ id, titulo, empresa, localidade, data_publicacao, descricao, 
     }
   };
 
+  const dataFormatada = new Date(data_publicacao).toLocaleDateString('pt-BR', {
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric'
+  })
+
   return (
     <Card className="hover:shadow-elegant transition-smooth group">
       <CardHeader className="space-y-2">
@@ -93,7 +99,7 @@ const JobCard = ({ id, titulo, empresa, localidade, data_publicacao, descricao, 
           </Badge>
           <Badge variant="outline" className="gap-1">
             <Clock className="h-3 w-3" />
-            {data_publicacao}
+            {dataFormatada}
           </Badge>
         </div>
       </CardHeader>
